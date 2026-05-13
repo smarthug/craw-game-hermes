@@ -1,0 +1,78 @@
+{
+  "active": false,
+  "mode": "deep-interview",
+  "current_phase": "complete",
+  "started_at": "2026-05-12T20:48:48.705Z",
+  "updated_at": "2026-05-12T20:48:48.705Z",
+  "session_id": "omx-1778618915914-a1pvrc",
+  "thread_id": "",
+  "turn_id": "019e1df3-0d6c-76a3-a78f-eeb4348d938d",
+  "input_lock": {
+    "active": true,
+    "scope": "deep-interview-auto-approval",
+    "acquired_at": "2026-05-12T20:48:48.705Z",
+    "blocked_inputs": [
+      "yes",
+      "y",
+      "proceed",
+      "continue",
+      "ok",
+      "sure",
+      "go ahead",
+      "next i should"
+    ],
+    "message": "Deep interview is active; auto-approval shortcuts are blocked until the interview finishes."
+  },
+  "run_outcome": "finish",
+  "task_description": "Three.js + Rapier Claw Game MVP",
+  "interview_id": "threejs-rapier-claw-game-mvp-20260512T204859Z",
+  "profile": "standard",
+  "type": "greenfield",
+  "initial_idea": "Implement a browser-based 3D claw machine game MVP using vanilla Three.js, TypeScript, Vite, and @dimforge/rapier3d-compat; no React/R3F; build must pass.",
+  "rounds": [
+    {
+      "round": 1,
+      "target": "decision-boundaries",
+      "answer": "yes"
+    },
+    {
+      "round": 2,
+      "target": "pressure-pass",
+      "answer": "first one"
+    }
+  ],
+  "current_ambiguity": 0.12,
+  "threshold": 0.2,
+  "max_rounds": 12,
+  "challenge_modes_used": [],
+  "codebase_context": {
+    "repository_shape": "effectively greenfield",
+    "evidence": [
+      "no package.json found",
+      "no src directory found",
+      "top-level contains .omx and doc"
+    ],
+    "context_snapshot_path": ".omx/context/threejs-rapier-claw-game-mvp-20260512T204859Z.md"
+  },
+  "current_stage": "intent-first",
+  "current_focus": "pressure-pass",
+  "context_snapshot_path": ".omx/context/threejs-rapier-claw-game-mvp-20260512T204859Z.md",
+  "scores": {
+    "intent": 0.98,
+    "outcome": 0.98,
+    "scope": 0.96,
+    "constraints": 0.98,
+    "success": 0.98
+  },
+  "readiness_gates": {
+    "non_goals": "explicit",
+    "decision_boundaries": "explicit",
+    "pressure_pass": "complete"
+  },
+  "lifecycle_outcome": "finished",
+  "completed_at": "2026-05-12T20:53:00Z",
+  "final_ambiguity": 0.08,
+  "transcript_path": ".omx/interviews/threejs-rapier-claw-game-mvp-20260512T204859Z.md",
+  "spec_path": ".omx/specs/deep-interview-threejs-rapier-claw-game-mvp.md",
+  "handoff": "implementation requested by original prompt; proceed against spec"
+}
